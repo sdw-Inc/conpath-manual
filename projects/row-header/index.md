@@ -48,7 +48,13 @@ has_children: false
    - 右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[削除]を選択します。
 
    <table><tr><td>
-   <img src="/assets/images/projects/row-header/4.png" width="30%">
+   <img src="/assets/images/projects/row-header/4.png" width="50%">
+   </td></tr></table>
+
+4. 確認画面に、一緒に削除されるタスクやマイルストーンが表示されます。内容を確認し、[削除する]ボタンをクリックします。
+
+   <table><tr><td>
+   <img src="/assets/images/projects/row-header/20.png" width="60%">
    </td></tr></table>
 
    行が削除されます。その際、行に含まれるタスク、マイルストーンも削除されます。
@@ -57,9 +63,28 @@ has_children: false
    <img src="/assets/images/projects/row-header/5.png" width="80%">
    </td></tr></table>
 
+## 削除した行を元に戻す
+
+削除してから24時間以内の行は、行に含まれていたタスクなどと一緒に元に戻すことができます。
+
+1. キャンバスの何もない場所で右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[削除した行を元に戻す…]を選択します。
+
+   <table><tr><td>
+   <img src="/assets/images/projects/row-header/21.png" width="60%">
+   </td></tr></table>
+
+2. 元に戻したい行の[元に戻す]ボタンをクリックします。
+
+   <table><tr><td>
+   <img src="/assets/images/projects/row-header/22.png" width="60%">
+   </td></tr></table>
+
+{: .note }
+削除してから24時間を過ぎた行は、元に戻すことができません。
+
 ## 行の挿入
 
-1. 行を挿入したい箇所の行ヘッダー上で右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[上に１行挿入]または[下に１行挿入]を選択します。
+1. 行を挿入したい箇所の行ヘッダー上で右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[上に1行挿入]または[下に1行挿入]を選択します。
 
    <table><tr><td>
    <img src="/assets/images/projects/row-header/6.png" width="80%">
@@ -70,6 +95,10 @@ has_children: false
    <table><tr><td>
    <img src="/assets/images/projects/row-header/7.png" width="80%">
    </td></tr></table>
+
+## 行の並べ替え
+
+移動したい行ヘッダー上で右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[行を上へ移動]または[行を下へ移動]を選択します。行に含まれるタスク、ネットワーク線、マイルストーンが連動して移動します。
 
 ## 行の高さの変更
 
@@ -114,7 +143,7 @@ has_children: false
 {: .note }
 縮小時の仕様は以下の通りです。  
 ・行ヘッダーのテキストは一番上の行のみ表示されます  
-・選択行内のタスク、ネットワーク線、マイルストーンのみ非表示になります  
+・選択行内のタスク、ネットワーク線、マイルストーン、図形が非表示になります  
 ・依存関係のタスクの左寄せの操作は非表示になっているエレメントにも適用されます
 
 ## 縮小された行を元に戻す
@@ -153,7 +182,7 @@ has_children: false
 
 ## 行のコピー
 
-1. コピーする行の行ヘッダー上で右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[行のコピー]を選択します。
+1. コピーする行の行ヘッダー上で右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[行をコピー]を選択します。
 
    <table><tr><td>
    <img src="/assets/images/projects/row-header/17.png" width="100%">

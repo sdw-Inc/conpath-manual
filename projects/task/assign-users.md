@@ -18,7 +18,20 @@ has_children: false
 
 ---
 
-## 担当者をアサインする
+## サイドバーから担当者を設定する
+
+1. タスクをクリックして選択します。
+
+2. サイドバーの[担当者]の[+]アイコンをクリックし、担当者を選択します。選択済みの担当者の[×]アイコンをクリックすると、アサインが解除されます。
+
+   <table><tr><td>
+   <img src="/assets/images/projects/task/assign-users/7.png" width="40%">
+   </td></tr></table>
+
+{: .note }
+複数のタスクを選択した状態で設定すると、選択したすべてのタスクにまとめて反映されます。
+
+## 編集画面から担当者をアサインする
 
 1. ツールバーの[選択]アイコンをクリックしてアクティブにします。
 
@@ -32,7 +45,7 @@ has_children: false
     - タスク右上の[編集]アイコンをクリックします。
     - 右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[編集]を選択します。
 
-4. 担当者をクリックします。
+4. 担当者の[+]アイコンをクリックします。
 
    <table><tr><td>
    <img src="/assets/images/projects/task/assign-users/1.png" width="80%">
@@ -47,7 +60,7 @@ has_children: false
 {: .note }
 プロジェクトにアサインされているメンバー、または組織の権限が管理者の方が選択候補に表示されます。
 
-## 担当者のアサインを解除する
+## 編集画面から担当者のアサインを解除する
 
 1. ツールバーの[選択]アイコンをクリックしてアクティブにします。
 
@@ -61,13 +74,7 @@ has_children: false
     - タスク右上の[編集]アイコンをクリックします。
     - 右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[編集]を選択します。
 
-4. 担当者をクリックします。
-
-   <table><tr><td>
-   <img src="/assets/images/projects/task/assign-users/1.png" width="80%">
-   </td></tr></table>
-
-5. 担当者から、アサインを解除する担当者を選択します。
+4. アサインを解除する担当者の[×]アイコンをクリックします。
 
    <table><tr><td>
    <img src="/assets/images/projects/task/assign-users/3.png" width="50%">
@@ -103,3 +110,13 @@ has_children: false
    <table><tr><td>
    <img src="/assets/images/projects/task/assign-users/6.png" width="100%">
    </td></tr></table>
+
+## 担当者・リソースのアイコンを表示する
+
+タスクの下に、担当者と関連リソースのアイコンが表示されます。
+
+<table><tr><td>
+<img src="/assets/images/projects/task/assign-users/8.png" width="60%">
+</td></tr></table>
+
+表示しないようにするには、キャンバスの何もない場所で右クリック(iPad:タッチ&ホールド)でコンテキストメニューを開き、[タスクの担当者・リソースを表示]のチェックを外します。

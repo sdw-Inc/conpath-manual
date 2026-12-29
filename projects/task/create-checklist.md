@@ -18,6 +18,20 @@ has_children: false
 
 ---
 
+## チェックリストの内容を確認する
+
+チェックリストが登録されているタスクには、チェックリストのアイコンが表示されます。アイコンにマウスカーソルを合わせると、チェックリストの概要が表示されます。
+
+<table><tr><td>
+<img src="/assets/images/projects/task/create-checklist/7.png" width="60%">
+</td></tr></table>
+
+アイコンをクリックすると、チェックリストの専用ウィンドウが開き、項目の追加や編集、チェックの更新ができます。
+
+<table><tr><td>
+<img src="/assets/images/projects/task/create-checklist/8.png" width="100%">
+</td></tr></table>
+
 ## チェックリストを追加する
 
 1. ツールバーの[選択]アイコンをクリックしてアクティブにします。
@@ -45,7 +59,8 @@ has_children: false
    </td></tr></table>
 
 {: .note }
-チェックリストにはURLを任意で登録することができます。URLをクリックすると外部のページが開かれます。
+チェックリストにはURLを任意で登録することができます。URLをクリックすると外部のページが開かれます。  
+エクセルやスプレッドシートのセルをコピーし、貼り付けて追加することもできます。
 
 ## チェックリストのチェック状態を更新する
 
@@ -66,6 +81,9 @@ has_children: false
    <table><tr><td>
    <img src="/assets/images/projects/task/create-checklist/3.png" width="70%">
    </td></tr></table>
+
+{: .note }
+すべての項目にチェックを入れると、タスクを完了にするかどうかの確認が表示されます。
 
 ## チェックリストを削除する
 
