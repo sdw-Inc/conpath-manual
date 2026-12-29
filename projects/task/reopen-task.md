@@ -28,7 +28,7 @@ has_children: false
    <img src="/assets/images/projects/task/reopen-task/2.png" width="30%">
    </td></tr></table>
     
-    - タスク右上の[編集]アイコンをクリックし、[作業を再開する]ボタンをクリックします。
+    - タスク右上の[編集]アイコンをクリックし、[タスクを再開する]ボタンをクリックします。
 
    <table><tr><td>
    <img src="/assets/images/projects/task/reopen-task/3.png" width="60%">

@@ -28,6 +28,12 @@ has_children: true
 
 プロジェクト一覧の行をクリックするとプロジェクトを新規タブで開きます。
 
+- アーカイブを表示  
+  チェックを入れると、アーカイブしたプロジェクトも一覧に表示されます。
+
+- 工数管理専用を表示  
+  チェックを入れると、[工数管理専用プロジェクト]({% link journal/projects.md %})も一覧に表示されます。
+
 ### メニュー
 <table><tr><td>
 <img src="/assets/images/projects/3.png" width="50%">
@@ -160,20 +166,35 @@ has_children: true
 <img src="/assets/images/projects/17.png" width="30%">
 </td></tr></table>
 
-- サイドバー  
-  選択された図形の詳細情報や編集可能項目が表示されます。
+タスクや図形を選択すると、画面の右側に詳細情報や編集可能項目が表示されます。  
+タスクを選択した場合は、[担当者]({% link projects/task/assign-users.md %})・[関連リソース]({% link projects/task/assign-resources.md %})・[レイヤー]({% link projects/layer/index.md %})もここから変更できます。
+
+### 右端のアイコン
 <table><tr><td>
-<img src="/assets/images/projects/18.png" width="5%">
+<img src="/assets/images/projects/21.png" width="59px">
 </td></tr></table>
+
+何も選択していないとき、画面の右端に表示されます。上から順に以下の画面を開きます。
 
 - ライブラリ  
-  使用頻度の高いアイテムをライブラリに登録し、任意のタイミングでキャンバス上に貼り付けることができます。
-<table><tr><td>
-<img src="/assets/images/projects/19.png" width="5%">
-</td></tr></table>
+  使用頻度の高いアイテムを登録し、任意のタイミングでキャンバス上に貼り付けることができます。詳しくは[ライブラリを使用する]({% link projects/library/index.md %})をご参照ください。
+
+- レイヤー  
+  レイヤーの追加や表示の切り替えができます。詳しくは[レイヤーの管理]({% link projects/layer/index.md %})をご参照ください。
 
 - コメント  
-  組織内のメンバーとコメントのやり取りをすることができます。
+  組織内のメンバーとコメントのやり取りをすることができます。詳しくは[コメントのやり取りをする]({% link projects/comment/index.md %})をご参照ください。
+
+- AI（ベータ版）  
+  工程表について質問したり、作成や変更を頼んだりすることができます。詳しくは[AIチャットを使う]({% link ai/chat.md %})をご参照ください。
+
+### レイヤーのウィンドウ
+
+キャンバスの右下に常に表示され、レイヤーの選択と表示の切り替えができます。詳しくは[レイヤーの管理]({% link projects/layer/index.md %}#レイヤーのウィンドウを使う)をご参照ください。
+
+### ミニマップ
+
+キャンバスの右下にある[全体図を表示]アイコンをクリックすると、プロジェクト全体を縮小したミニマップが表示されます。詳しくは[検索とミニマップ]({% link projects/search.md %})をご参照ください。
 
 ### 行ヘッダー
 

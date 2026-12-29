@@ -37,8 +37,17 @@ has_children: false
 - リソース  
   [リソース]({% link resources/index.md  %})を開きます。
 
+- 活動記録  
+  [活動記録]({% link journal/index.md  %})を開きます。
+
 - 設定  
   [設定]({% link settings/index.md  %})を開きます。
+
+{: .note }
+[プロジェクト]の横の数字は、現在のプロジェクトの件数と、契約中のプランで登録できる件数です。  
+ライトプランでは、[ロードマップ]と[リソース]は表示されません。  
+[活動記録]は、組織の設定で使わないようにしている場合は表示されません。
+
 <table><tr><td>
 <img src="/assets/images/basic/3.png" width="20%">
 </td></tr></table>
