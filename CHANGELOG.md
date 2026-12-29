@@ -45,9 +45,9 @@ layout: default
 - [行ヘッダー](/projects/row-header/)で行を縮小すると、行内に含まれる通常図形が非表示になるようになりました
 - プロジェクト画面にレイヤーの常時表示ウィンドウが追加されました
 - [レイヤーの管理](/projects/layer/)で、タスクやマイルストーンを含むレイヤーも、確認ダイアログのあとで削除できるようになりました
-- サイドバーから[担当者](/projects/task/assign-users/)・[関連リソース](/projects/task/assign-resources/)を設定できるようになりました
+- サイドバーから[担当者]({% link projects/task/assign-users.md %})・[関連リソース]({% link projects/task/assign-resources.md %})を設定できるようになりました
 - タスクに担当者・関連リソースのアイコンが表示されるようになりました
-- タスクのチェックリストアイコンから、[チェックリスト](/projects/task/create-checklist/)専用ウィンドウを開いて編集できるようになりました
+- タスクのチェックリストアイコンから、[チェックリスト]({% link projects/task/create-checklist.md %})専用ウィンドウを開いて編集できるようになりました
 - チェックリストアイコンをホバーすると、概要が表示されるようになりました
 - 線の色と塗りつぶし色のカラーパターンが増えました
 - ロードマップ、リソース画面のUIを改善しました
@@ -88,7 +88,7 @@ layout: default
 ## Release v1.5.7
 
 ### 新機能
-- [チェックリストの並べ替え](/projects/task/create-checklist/#チェックリストの並べ替えをする)ができるようになりました
+- [チェックリストの並べ替え]({% link projects/task/create-checklist.md %}#チェックリストの並べ替えをする)ができるようになりました
 
 ## Release v1.5.6
 
