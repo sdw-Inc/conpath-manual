@@ -42,7 +42,7 @@ has_children: false
 
 ## ミニマップを表示する
 
-1. キャンバスの右下にある[全体図を表示]アイコンをクリックします。
+1. キャンバスの右下にある[ミニマップを表示]アイコンをクリックします。
 
    <table><tr><td>
    <img src="/assets/images/projects/search/2.png" width="30%">
