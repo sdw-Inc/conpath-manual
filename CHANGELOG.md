@@ -7,6 +7,19 @@ layout: default
 
 <!-- All notable user-facing changes to this project are documented in this file. -->
 
+## Release v1.10.0
+
+### 新機能
+- プロジェクトの[履歴](/projects/history)を保存できるようになりました。変更点の確認や、前の内容に戻す操作ができます
+- 工程表を[Excelに出力](/projects/excel-export)できるようになりました
+- プロジェクトに[状態](/projects/project-state)（計画中・進行中・完了）を設定できるようになりました。完了したプロジェクトは、契約のプロジェクト数に含まれません
+- [ロードマップ](/roadmap/progress/#プロジェクトの状態の表示)で、プロジェクトの状態と、当初計画からのずれが分かるようになりました
+- [休日](/projects/manage-project/#プロジェクトの休日を設定する)を追加したときに、重なるタスクを後ろにずらせるようになりました
+- [印刷](/projects/manage-project/#プロジェクトを印刷する)に、保存した履歴の日付を載せられるようになりました
+- [スマートフォン](/mobile/#工程表を見る)で、プロジェクトの一覧から工程表を開けるようになりました
+- 小さいiPadを縦向きにしたときも、工程表を編集できるようになりました
+- その他、不具合の修正やパフォーマンスの改善を実施しました
+
 ## Release v1.9.0
 
 ### 新機能
