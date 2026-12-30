@@ -16,13 +16,13 @@ has_children: false
    </td></tr></table>
 
 2. タスクをクリックして選択します。
-3. タスク両端のいずれかのサークルをクリックします。
+3. タスクの左端のサークル、または右端の日数が表示されているサークルにカーソルを合わせます。
 
    <table><tr><td>
    <img src="/assets/images/projects/task/change-period-task/1.png" width="40%">
    </td></tr></table>
 
-4. 左右方向にドラッグし、目的のポイントでドロップします。
+4. 左右方向にドラッグし、目的のポイントでドロップします。ドラッグしている間は、変更後の期間と稼働日数、増減した日数が表示されます。
 
    <table><tr><td>
    <img src="/assets/images/projects/task/change-period-task/2.png" width="40%">
@@ -34,7 +34,9 @@ has_children: false
    </td></tr></table>
 
 {: .note }
-この操作では稼働日数が保持されたまま移動します。 
+タスクを選択していなくても、端をドラッグして期間を変更できます。  
+右端の外側にある小さなサークルは、[ネットワーク線]({% link projects/dependence/index.md %})を引くためのものです。  
+ドラッグしている間にEscキーを押すと、元の期間に戻ります。  
 ダイアログの表示は、右クリックのコンテキストメニューから[依存関係のタスクを移動する際に確認ダイアログを表示]を選択してOFFにすることができます。   
 
 {: .warning }

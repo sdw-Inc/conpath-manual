@@ -33,13 +33,13 @@ has_children: false
    <img src="/assets/images/settings/teams/1.png" width="80%">
    </td></tr></table>
 
-3. チーム名を入力し、[メンバーを選ぶ]ボタンをクリックします。
+3. チーム名を入力し、[メンバーを追加]ボタンをクリックします。
 
    <table><tr><td>
    <img src="/assets/images/settings/teams/2.png" width="100%">
    </td></tr></table>
 
-4. チームに追加するメンバーにチェックマークを付けて、[選択したメンバーを追加する]ボタンをクリックします。
+4. チームに追加するメンバーにチェックを入れます。チェックを入れたメンバーは、下の一覧に追加されます。
 
    <table><tr><td>
    <img src="/assets/images/settings/teams/3.png" width="100%">

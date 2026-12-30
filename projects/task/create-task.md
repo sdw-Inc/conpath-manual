@@ -22,16 +22,16 @@ has_children: false
    </td></tr></table>
 
 3. 右方向にドラッグし、目的のポイントでドロップします。  
-   タスクの終点に稼働日数が表記されます。
+   ドラッグしている間は、タスクの期間と稼働日数が表示されます。
    
    <table><tr><td>
    <img src="/assets/images/projects/task/create-task/2.png" width="40%">
    </td></tr></table>
 
-4. タイトルや担当者などの情報を入力し、[×]アイコンをクリックして編集画面を閉じます。
+4. タイトルや担当者などの情報を入力し、[閉じる]ボタンをクリックします。入力した内容は自動で保存されます。
    
    <table><tr><td>
-   <img src="/assets/images/projects/task/create-task/3.png" width="40%">
+   <img src="/assets/images/projects/task/create-task/3.png" width="60%">
    </td></tr></table>
    
    ツールバーの[ロック]がアクティブの場合、タイトルの入力がスキップされ、連続でタスクを作成することができます。

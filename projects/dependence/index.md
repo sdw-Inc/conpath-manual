@@ -26,13 +26,13 @@ has_children: false
    </td></tr></table>
 
 2. タスクをクリックして選択します。
-3. タスク終点から出ているサークルをクリックします。
+3. タスクの終点の右側にある、小さなサークルにカーソルを合わせます。
 
    <table><tr><td>
    <img src="/assets/images/projects/dependence/1.png" width="40%">
    </td></tr></table>
   
-4. 依存対象にするタスクの始点/マイルストーンまでドラッグし、ホバーアニメーションが表示されている状態でドロップします。
+4. サークルを依存対象にするタスクの始点/マイルストーンまでドラッグし、ホバーアニメーションが表示されている状態でドロップします。
 
    <table><tr><td>
    <img src="/assets/images/projects/dependence/2.png" width="40%">

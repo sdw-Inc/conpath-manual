@@ -27,7 +27,7 @@ has_children: false
    <img src="/assets/images/projects/task/holiday-settings/1.png" width="40%">
    </td></tr></table>
     
-5. 表示されたカレンダー内で休日を選択し、[×]アイコンをクリックして編集画面を閉じます。
+5. 表示されたカレンダー内で休日を選択し、[閉じる]ボタンをクリックして編集画面を閉じます。
 
    <table><tr><td>
    <img src="/assets/images/projects/task/holiday-settings/2.png" width="40%">
