@@ -42,6 +42,8 @@ has_children: false
    <img src="/assets/images/projects/project-state/1.png" width="60%">
    </td></tr></table>
 
+[プロジェクトの編集画面]({% link projects/manage-project/index.md %}#プロジェクトの設定を変更する)の[プロジェクトの状態]から変更することもできます。
+
 {: .note }
 この設定は組織の権限がオーナー、またはプロジェクトの権限が管理者のみ可能です。
 

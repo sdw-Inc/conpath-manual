@@ -28,7 +28,7 @@ has_children: false
    <img src="/assets/images/projects/task/close-task/2.png" width="30%">
    </td></tr></table>
     
-    - タスク右上の[編集]アイコンをクリックし、[タスクを完了にする]ボタンをクリックします。
+    - タスク右上の[編集]アイコンをクリックし、右上の[タスクを完了にする]ボタンをクリックします。
 
    <table><tr><td>
    <img src="/assets/images/projects/task/close-task/3.png" width="60%">
